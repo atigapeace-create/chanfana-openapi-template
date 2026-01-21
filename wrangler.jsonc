@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "chanfana-openapi-template",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "PeeJee-Tradingbot",
+			"database_id": "fec10dc9-c8b5-477a-a648-d2ef5e9f2ec8"
+		}
+	]
+}
